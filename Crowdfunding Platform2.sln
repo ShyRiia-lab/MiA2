@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crowdfunding Platform2", "Crowdfunding Platform2.csproj", "{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrowdfundingPlatformTest", "..\..\МiА\CrowdfundingPlatformTest\CrowdfundingPlatformTest.csproj", "{002E3812-C065-8D68-7913-84A9687EDE69}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrowdfundingPlatform.IntegrationTests", "..\..\МiА\CrowdfundingPlatform.IntegrationTests\CrowdfundingPlatform.IntegrationTests.csproj", "{9A4C11C5-EE1F-B72F-6523-18B6F784B061}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{002E3812-C065-8D68-7913-84A9687EDE69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{002E3812-C065-8D68-7913-84A9687EDE69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{002E3812-C065-8D68-7913-84A9687EDE69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{002E3812-C065-8D68-7913-84A9687EDE69}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A4C11C5-EE1F-B72F-6523-18B6F784B061}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A4C11C5-EE1F-B72F-6523-18B6F784B061}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A4C11C5-EE1F-B72F-6523-18B6F784B061}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A4C11C5-EE1F-B72F-6523-18B6F784B061}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B19EA975-817D-4AD9-8C9E-B2C40EF979D2}
+	EndGlobalSection
+EndGlobal

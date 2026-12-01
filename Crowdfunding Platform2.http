@@ -1,0 +1,14 @@
+@Crowdfunding_Platform_HostAddress = http://localhost:5008
+
+GET {{Crowdfunding_Platform_HostAddress}}/api/campaigns
+Accept: application/json
+
+POST {{Crowdfunding_Platform_HostAddress}}/api/campaigns
+Content-Type: application/json
+
+{
+  "title": "≤нновац≥йний еко-рюкзак",
+  "description": "–юкзак ≥з сон€чними панел€ми та переробленого пластику.",
+  "targetAmount": 25000,
+  "deadline": "2026-11-20T00:00:00Z"
+}
