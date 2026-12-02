@@ -1,7 +1,7 @@
 ﻿using AutoMapper;
-using Crowdfunding_Platform.Models;
+using Crowdfunding_Platform2.Models;
 
-namespace Crowdfunding_Platform.Mappings;
+namespace Crowdfunding_Platform2.Mappings;
 
 public class CampaignProfile : Profile
 {

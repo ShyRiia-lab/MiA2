@@ -1,4 +1,4 @@
-﻿namespace Crowdfunding_Platform.Models;
+﻿namespace Crowdfunding_Platform2.Models;
 
 public record RegisterRequestDto(string Email, string Password);
 public record LoginRequestDto(string Email, string Password);

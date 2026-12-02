@@ -1,6 +1,6 @@
-﻿using Crowdfunding_Platform.Models;
+﻿using Crowdfunding_Platform2.Models;
 
-namespace Crowdfunding_Platform.Repositories;
+namespace Crowdfunding_Platform2.Repositories;
 
 public interface ICampaignRepository
 {

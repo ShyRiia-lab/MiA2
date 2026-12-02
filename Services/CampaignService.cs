@@ -1,6 +1,6 @@
 ﻿using AutoMapper;
-using Crowdfunding_Platform.Models;
-using Crowdfunding_Platform.Repositories;
+using Crowdfunding_Platform2.Models;
+using Crowdfunding_Platform2.Repositories;
 
 public class CampaignService : ICampaignService
 {

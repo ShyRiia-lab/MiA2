@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>Crowdfunding_Platform2</RootNamespace>
+    <DefaultItemExcludes>$(DefaultItemExcludes);CPINTGRTest/**;UTest/**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>

@@ -1,4 +1,4 @@
-﻿namespace Crowdfunding_Platform.Models
+﻿namespace Crowdfunding_Platform2.Models
 {
     public class CampaignDto
     {

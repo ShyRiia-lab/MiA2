@@ -1,4 +1,4 @@
-﻿using Crowdfunding_Platform.Models;
+﻿using Crowdfunding_Platform2.Models;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;
@@ -6,7 +6,7 @@ using System.Security.Claims;
 using System.Security.Cryptography;
 using System.Text;
 
-namespace Crowdfunding_Platform.Services;
+namespace Crowdfunding_Platform2.Services;
 
 public class TokenService : ITokenService
 {

@@ -1,7 +1,7 @@
-using Crowdfunding_Platform.Mappings;
-using Crowdfunding_Platform.Models;
-using Crowdfunding_Platform.Repositories;
-using Crowdfunding_Platform.Services;
+using Crowdfunding_Platform2.Mappings;
+using Crowdfunding_Platform2.Models;
+using Crowdfunding_Platform2.Repositories;
+using Crowdfunding_Platform2.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 
 using Microsoft.Extensions.Options;

@@ -1,8 +1,8 @@
-﻿using Crowdfunding_Platform.Models;
+﻿using Crowdfunding_Platform2.Models;
 using Microsoft.Extensions.Options;
 using MongoDB.Driver;
 
-namespace Crowdfunding_Platform.Repositories;
+namespace Crowdfunding_Platform2.Repositories;
 
 public class UserRepository : IUserRepository
 {

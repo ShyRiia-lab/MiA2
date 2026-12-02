@@ -1,11 +1,11 @@
-﻿using Crowdfunding_Platform.Models;
-using Crowdfunding_Platform.Repositories;
-using Crowdfunding_Platform.Services;
+﻿using Crowdfunding_Platform2.Models;
+using Crowdfunding_Platform2.Repositories;
+using Crowdfunding_Platform2.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 
-namespace Crowdfunding_Platform.Controllers;
+namespace Crowdfunding_Platform2.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

@@ -5,9 +5,9 @@ VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crowdfunding Platform2", "Crowdfunding Platform2.csproj", "{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrowdfundingPlatformTest", "..\..\МiА\CrowdfundingPlatformTest\CrowdfundingPlatformTest.csproj", "{002E3812-C065-8D68-7913-84A9687EDE69}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPINTGRTest", "..\CPINTGRTest\CPINTGRTest.csproj", "{23C1B0A6-CFE5-4CB2-9896-7A86A3E550DF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrowdfundingPlatform.IntegrationTests", "..\..\МiА\CrowdfundingPlatform.IntegrationTests\CrowdfundingPlatform.IntegrationTests.csproj", "{9A4C11C5-EE1F-B72F-6523-18B6F784B061}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UTest", "..\UTest\UTest.csproj", "{27D0BCBC-2F12-43A4-91D0-4D14A398E6EC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -19,14 +19,14 @@ Global
 		{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}.Release|Any CPU.Build.0 = Release|Any CPU
-		{002E3812-C065-8D68-7913-84A9687EDE69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{002E3812-C065-8D68-7913-84A9687EDE69}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{002E3812-C065-8D68-7913-84A9687EDE69}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{002E3812-C065-8D68-7913-84A9687EDE69}.Release|Any CPU.Build.0 = Release|Any CPU
-		{9A4C11C5-EE1F-B72F-6523-18B6F784B061}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{9A4C11C5-EE1F-B72F-6523-18B6F784B061}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{9A4C11C5-EE1F-B72F-6523-18B6F784B061}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{9A4C11C5-EE1F-B72F-6523-18B6F784B061}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23C1B0A6-CFE5-4CB2-9896-7A86A3E550DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23C1B0A6-CFE5-4CB2-9896-7A86A3E550DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23C1B0A6-CFE5-4CB2-9896-7A86A3E550DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23C1B0A6-CFE5-4CB2-9896-7A86A3E550DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27D0BCBC-2F12-43A4-91D0-4D14A398E6EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27D0BCBC-2F12-43A4-91D0-4D14A398E6EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27D0BCBC-2F12-43A4-91D0-4D14A398E6EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27D0BCBC-2F12-43A4-91D0-4D14A398E6EC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

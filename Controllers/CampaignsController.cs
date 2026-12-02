@@ -1,4 +1,4 @@
-﻿using Crowdfunding_Platform.Models;
+﻿using Crowdfunding_Platform2.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
