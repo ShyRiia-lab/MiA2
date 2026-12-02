@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Crowdfunding Platform2\Crowdfunding Platform2.csproj" />
+    <ProjectReference Include="..\Crowdfunding Platform2.csproj" />
   </ItemGroup>
 
   <ItemGroup>

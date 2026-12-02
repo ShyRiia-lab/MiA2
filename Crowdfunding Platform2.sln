@@ -5,9 +5,9 @@ VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crowdfunding Platform2", "Crowdfunding Platform2.csproj", "{D32A213F-F2DD-4E28-80EB-4CD1968B9F65}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPINTGRTest", "..\CPINTGRTest\CPINTGRTest.csproj", "{23C1B0A6-CFE5-4CB2-9896-7A86A3E550DF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPINTGRTest", "CPINTGRTest\CPINTGRTest.csproj", "{23C1B0A6-CFE5-4CB2-9896-7A86A3E550DF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UTest", "..\UTest\UTest.csproj", "{27D0BCBC-2F12-43A4-91D0-4D14A398E6EC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UTest", "UTest\UTest.csproj", "{27D0BCBC-2F12-43A4-91D0-4D14A398E6EC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
